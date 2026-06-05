@@ -1,0 +1,3 @@
+## 2026-06-05 - Repository Entry-Point UX
+**Learning:** In asset-only repositories, the "Entry Point" (README and file naming) is the primary user interface. Non-descriptive filenames (e.g., camera defaults) and missing documentation create a high-friction environment that feels "empty" even when assets are present. Surfacing technical metadata and design tokens directly in the README serves as a significant micro-UX improvement for developers.
+**Action:** Always ensure the primary asset has an accessible, descriptive filename and that the README surfaces design tokens (colors, dimensions) as ready-to-use variables.
