@@ -1,0 +1,3 @@
+## 2026-06-05 - Improving Developer UX in Asset-Only Repositories
+**Learning:** In repositories containing only raw assets (like photos or designs) with non-descriptive or non-ASCII filenames, the primary UX barrier is discoverability and ease of development. Renaming files to descriptive, ASCII-safe names and surfacing technical metadata in a README drastically reduces the friction for developers and designers trying to use those assets.
+**Action:** Always rename non-descriptive/non-ASCII asset filenames first, and document their technical specs (resolution, equipment, palette) as 'Design Tokens' in the README to facilitate implementation.
