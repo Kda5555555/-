@@ -1,0 +1,3 @@
+## 2026-06-11 - Asset Accessibility & Developer UX in Minimal Repositories
+**Learning:** In asset-centric repositories, the absence of descriptive, ASCII-compliant filenames and basic documentation (README) creates immediate barriers for both screen-reader users and developers using terminal-based tools. A filename like 'IMG_٢٠٢٤...' is non-descriptive and can cause tool failures, while the lack of technical metadata (resolution, aspect ratio) increases cognitive load for designers and developers.
+**Action:** Always rename non-descriptive or non-ASCII assets to clear, kebab-case names. Immediately establish a README that surfaces technical metadata and design tokens (colors, dimensions) as first-class citizens to provide instant context.
