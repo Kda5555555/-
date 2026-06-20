@@ -1,0 +1,3 @@
+## 2026-06-20 - Non-ASCII Filenames and Tool Chain Compatibility
+**Learning:** Filenames containing non-ASCII characters (e.g., Arabic-Indic numerals) can cause standard technical tools like `read_media_file` to fail, even if the file exists on the filesystem. This creates a significant "Developer UX" barrier and hinders accessibility for screen readers or environments that don't support those character sets by default.
+**Action:** Renaming assets to descriptive, ASCII-based filenames (e.g., 'zigzag_rolling.jpg') is a high-priority UX task in asset-centric repositories to ensure tool compatibility and baseline accessibility.
