@@ -1,0 +1,3 @@
+## 2026-06-23 - Improving Developer UX in Asset-Centric Repositories
+**Learning:** In repositories centered on visual assets, the absence of documentation and descriptive filenames creates a high-friction environment for developers and screen-reader users alike. Renaming assets to descriptive ASCII filenames and surfacing technical metadata/design tokens directly in the README significantly lowers the barrier to entry and ensures accessibility from the start.
+**Action:** Always start by renaming non-descriptive assets and extracting metadata to provide immediate context in a comprehensive README.
